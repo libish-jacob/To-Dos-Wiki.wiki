@@ -1,0 +1,1 @@
+How to collect data from application.
